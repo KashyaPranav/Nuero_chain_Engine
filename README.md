@@ -1,4 +1,4 @@
-✨Mini Workflow Engine 
+✨Neuro Chain Engine :
 A lightweight, Python-based graph engine for building agentic workflows, inspired by LangGraph. It supports nodes, shared state, conditional branching, loops, and background execution.
 It supports:
 	•	🧩 Node-based execution
@@ -78,3 +78,4 @@ Connect to ws://127.0.0.1:8000/ws/run/code-review-agent using Postman or a WebSo
 1. Database Persistence: Move state storage from memory to a database to save runs after restart.
 2. Distributed Task Queues: Implement Celery or Redis for robust production task handling.
 3. Dynamic Graph API: Allow users to define new node structures purely via JSON instead of pre-coded Python classes.
+
